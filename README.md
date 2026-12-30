@@ -2,6 +2,8 @@
 
 Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [Sublime Text](https://www.sublimetext.com).
 
+
+![Flynt dark and light](assets/screenshot.png)
 ## Install
 
 ### Manual
